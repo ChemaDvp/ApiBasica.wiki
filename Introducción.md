@@ -1,1 +1,2 @@
-Welcome to the ApiBasica wiki!
+## Objetivo
+Api básica para consumir en una aplicación Android, con un CRUD, para poder crear, actualizar y borrar registros.
